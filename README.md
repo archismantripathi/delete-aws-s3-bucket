@@ -42,3 +42,6 @@ Grant access to the specific bucket and its objects.
 | Abort incomplete uploads | `s3:AbortMultipartUpload` |
 | Delete objects and versions | `s3:DeleteObject`, plus `s3:DeleteObjectVersion` for versioned entries |
 | Delete the empty bucket | `s3:DeleteBucket` |
+
+
+TO GET AWS CREDENTIALS JUST INSTALL AWS CLI AND RUN `aws login` FIRST.
